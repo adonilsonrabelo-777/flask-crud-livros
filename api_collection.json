@@ -1,0 +1,34 @@
+{
+    "endpoints": [
+        {
+            "method": "POST",
+            "url": "/livros",
+            "description": "Cadastrar novo livro",
+            "body": {
+                "titulo": "string",
+                "autor": "string",
+                "ano": "integer"
+            }
+        },
+        {
+            "method": "GET",
+            "url": "/livros",
+            "description": "Listar todos os livros"
+        },
+        {
+            "method": "PUT",
+            "url": "/livros/{id}",
+            "description": "Atualizar livro existente",
+            "body": {
+                "titulo": "string",
+                "autor": "string",
+                "ano": "integer"
+            }
+        },
+        {
+            "method": "DELETE",
+            "url": "/livros/{id}",
+            "description": "Excluir livro existente"
+        }
+    ]
+}
